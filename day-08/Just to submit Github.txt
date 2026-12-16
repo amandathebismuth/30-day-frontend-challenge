@@ -1,0 +1,3 @@
+Just to submit Github Repo link
+
+https://github.com/amandathebismuth/30-day-frontend-challenge

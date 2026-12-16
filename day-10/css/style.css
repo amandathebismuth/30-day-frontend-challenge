@@ -1,0 +1,38 @@
+body  {
+    background-color: #f4f7fb;
+}
+
+
+p {
+    
+}
+
+h1 {
+    color: indigo;
+}
+
+a {
+    color: brown;
+}
+
+.card {
+    color: whitesmoke;
+    background-color: black;
+}
+
+#main-heading {
+    color: whitesmoke;
+    background-color: black;
+}
+
+h1, h2, h3 {
+  color: #0b2a6b;
+}
+
+#main-title {
+  text-transform: uppercase;
+}
+
+nav a {
+    text-decoration: none;
+}

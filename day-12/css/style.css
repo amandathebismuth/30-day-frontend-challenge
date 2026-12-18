@@ -1,0 +1,126 @@
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fraunces', serif;
+    font-weight: 660;
+}
+
+.main-heading {
+    font-family: 'Fraunces', serif;
+    font-weight: 900;
+    text-align: center;
+    margin: 2rem;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    padding: 0.5rem;
+}
+
+#top {
+    color: #FFFFFF;
+    text-align: center;
+    background-color: #23022E;
+}
+
+body {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    font-size: 1.15rem;
+    letter-spacing: 0.012345rem;
+    line-height: 1.6;
+    text-transform: none;
+}
+
+input, textarea {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    border-radius: 5px;
+}
+
+.a-paragraph {
+    line-height: 1.6;
+    width: 100%;
+    font-size: 1.15rem;
+    letter-spacing: 0.012345rem;
+    line-height: 1.6;
+    text-transform: none;
+}
+
+.uls {
+    line-height: 150%;
+    width: 100%;
+    font-size: 1.15rem;
+    letter-spacing: 0.012345rem;
+    line-height: 1.6;
+    text-transform: none;
+}
+
+main, header {
+    background-color: #ADA8B6;
+}
+
+#main-footer, #allbtt {
+    background-color: #23022E;
+    text-align: center;
+    color: #ADA8B6;
+}
+
+nav a {
+    color: #ADA8B6;
+    text-decoration: none;
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
+
+hr {
+    border: 0;
+    height: 0.09rem;
+    background-color: #ADA8B6;
+    margin: 0;
+}
+
+/* Keep your lists and spacing intact, and ONLY target the gap between main and footer */
+main {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+#main-footer {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+#main-footer p {
+    margin-top: 0;
+}
+
+/* Also check the last elements right inside <main> */
+main ol:last-of-type,
+main hr {
+    margin-bottom: 0;
+}
+
+/* Remove the gap between header and main */
+header {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+main {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+/* Stop the last element inside header or first element inside main from pushing them apart */
+header *:last-child {
+    margin-bottom: 0;
+}
+
+main *:first-child {
+    margin-top: 0;
+}
+
+#myaudio {
+    margin-left: 1rem;
+}
+

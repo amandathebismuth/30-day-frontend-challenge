@@ -1,0 +1,26 @@
+h1  {
+
+}
+
+#title {
+    color: red;
+}
+
+.heading {
+    color: green;
+}
+
+.heading {
+    color: aqua;
+}
+
+
+body {
+    color: blueviolet;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif, cursive;
+    border: solid black;
+}
+
+/* Specificity score
+    0, 1, 2, 2
+*/
